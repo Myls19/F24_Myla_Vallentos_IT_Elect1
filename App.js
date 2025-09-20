@@ -1,21 +1,16 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native'; 
+import React from 'react';
+import { SafeAreaView } from 'react-native';
+import CounterApp from './Activity5/CounterApp';
+import ColorChanger from './Activity5/ColorChanger';
 
-export default function App() {
+const App = () => {
+
   return (
-    <View style={styles.container}>
-      <Text>Myla Vallentos</Text>
-      <Text>BSIT 3 Block1</Text>
-      <StatusBar style="auto" />
-    </View>
+    <> 
+       <CounterApp />
+      <ColorChanger/> 
+   </>
   );
-}
+};
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
