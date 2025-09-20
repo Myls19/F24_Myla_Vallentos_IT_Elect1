@@ -1,16 +1,12 @@
-import React from 'react';
-import { SafeAreaView } from 'react-native';
-import CounterApp from './Activity5/CounterApp';
-import ColorChanger from './Activity5/ColorChanger';
+import React from "react";
+import ChatScreen from "./MidAct1/ChatScreen";
+import CommentSection from "./MidAct1/CommentSection";
 
-const App = () => {
-
+export default function App() {
   return (
-    <> 
-       <CounterApp />
-      <ColorChanger/> 
-   </>
+    <>
+      <ChatScreen />
+      <CommentSection />
+    </>
   );
-};
-
-export default App;
+}
